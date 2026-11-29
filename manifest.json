@@ -1,7 +1,7 @@
 {
   "id": "continue-obsidian",
   "name": "续行 · Continue",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "minAppVersion": "1.5.0",
   "description": "连接续行记录与原稿，追加录音转写，同步选定笔记、云待办及日程。",
   "author": "Continue",
