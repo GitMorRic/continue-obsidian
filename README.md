@@ -10,7 +10,7 @@
 
 ## 手动安装或更新
 
-[在 GitHub 下载最新版 ZIP](https://github.com/GitMorRic/continue-obsidian/releases/latest/download/continue-obsidian.zip) · [从续行官网下载 0.8.4](https://app.rejoinflow.com/downloads/continue-obsidian-0.8.4.zip) · [官网文件校验值](https://app.rejoinflow.com/downloads/continue-obsidian-0.8.4.zip.sha256)
+[在 GitHub 下载最新版 ZIP](https://github.com/GitMorRic/continue-obsidian/releases/latest/download/continue-obsidian.zip) · [从续行官网下载 0.8.5](https://app.rejoinflow.com/downloads/continue-obsidian-0.8.5.zip) · [官网文件校验值](https://app.rejoinflow.com/downloads/continue-obsidian-0.8.5.zip.sha256)
 
 将 ZIP 里的 `continue-obsidian` 文件夹放进笔记库的 `.obsidian/plugins/` 目录。升级时先备份配置，保留 `data.json`，替换 `main.js`、`manifest.json` 和 `styles.css` 后重新启用插件。
 
